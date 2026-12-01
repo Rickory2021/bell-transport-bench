@@ -5,6 +5,8 @@ A benchmark for creating a Bell pair between two distant qubits and protecting i
 
 **The question:** given a coupling graph, two fixed ports and a noise model, how well can we create |Φ+⟩ between the ports, what does error detection buy, and what does it cost in gates, ancillas and discarded shots?
 
+**The team's video presentation** of the Fall Fest submission is [on YouTube](https://www.youtube.com/watch?v=xubLIzgCkIo).
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Rickory2021/bell-transport-bench/blob/submission/notebooks/bp.output.submission.ipynb)
 
 **The submission notebook opens in Colab with the badge above, at the `submission` tag.** It needs Python 3.12 or later, installs the pinned packages in its first cell, and carries the code and recorded runs it needs, so it runs with no copy of the repo. To read it with every output, without running anything, open its executed copy, `notebooks/bp.output.submission.executed.ipynb`, [on GitHub](https://github.com/Rickory2021/bell-transport-bench/blob/submission/notebooks/bp.output.submission.executed.ipynb) or [in Colab](https://colab.research.google.com/github/Rickory2021/bell-transport-bench/blob/submission/notebooks/bp.output.submission.executed.ipynb). The tutorial and workbench notebooks import `bellbench` from the repo, so they run only in a clone set up with `make setup`, not from a Colab link.
